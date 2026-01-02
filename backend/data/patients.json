@@ -1,0 +1,20 @@
+[
+  {
+    "id": "1767333238871",
+    "name": "Ramesh Kumar",
+    "age": "46",
+    "disease": "Type 2 Diabetes"
+  },
+  {
+    "id": "1767333258129",
+    "name": "Anitha Sharma",
+    "age": "32",
+    "disease": "Thyroid"
+  },
+  {
+    "id": "1767333705266",
+    "name": "Virat ",
+    "age": "34",
+    "disease": "Muscle Cramps"
+  }
+]
